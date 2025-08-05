@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f1f3f6;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #2874f0;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar .logo {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.navbar .logo span {
+    color: yellow;
+}
+
+.navbar input {
+    flex: 1;
+    padding: 7px;
+    border-radius: 2px;
+    border: none;
+}
+
+.navbar .btn {
+    background-color: white;
+    color: #2874f0;
+    padding: 5px 12px;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+/* Categories */
+.categories {
+    background-color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid #ccc;
+}
+
+.cat {
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Hero */
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #f0f2f5, #e3ecff);
+    padding: 30px 0;
+    margin: 10px 0;
+}
+
+.hero-banner {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 12px;
+}
+
+.hero-content {
+    flex: 1;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 32px;
+    color: #2e2e2e;
+    margin-bottom: 10px;
+}
+
+.hero-content .price {
+    font-size: 20px;
+    color: #007aff;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.hero-content .features {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 16px;
+}
+
+.hero-content .cta {
+    background-color: #2874f0;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    max-width: 300px;
+    height: auto;
+}
+
+
+/* Offers */
+.offers {
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+}
+
+.offers h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.offer-row {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.offer-card {
+    width: 150px;
+    text-align: center;
+}
+
+.offer-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
